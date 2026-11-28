@@ -2,7 +2,7 @@
 
 An AI-powered study assistant for students. Upload your notes, ask questions in plain English, and get answers **with the page they came from**. It also writes summaries, generates quizzes, and tracks which topics you keep getting wrong.
 
-> **Live demo:** _add your link here_  |  **Built by:** _your name, B.Tech IT_
+> **Live demo:** http://127.0.0.1:8000 |  **Built by:** PIYUSH PATIL, B.Tech IT_
 
 ## Features
 
@@ -97,5 +97,4 @@ data/               SQLite database and secret key (created on first run)
 - [ ] Postgres support for hosted deployment
 
 ## License
-
-Add a license of your choice (MIT is common for student projects).
+MIT
